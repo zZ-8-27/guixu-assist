@@ -4,7 +4,7 @@
 
 ## 下载
 
-请到 [Releases](../../releases/latest) 下载最新 APK（当前 v1.2.11）。
+请到 [Releases](../../releases/latest) 下载最新 APK（当前 v1.2.15）。
 
 > 应用启动时会自动读取本仓库根目录的 `update.json`，发现新版本后自动下载（GitHub 直连失败时自动切换加速镜像），下载完成后由系统安装器确认安装。
 
@@ -36,9 +36,9 @@
 
 ```json
 {
-  "versionCode": 39,
-  "versionName": "1.2.9",
-  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.9/guixu-assist-1.2.9.apk",
+  "versionCode": 45,
+  "versionName": "1.2.15",
+  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.15/guixu-assist-1.2.15.apk",
   "size": 31648753,
   "sha256": "<apk sha256>",
   "notes": "版本说明"
