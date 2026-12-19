@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.2.11",
-  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.11/guixu-assist-1.2.11.apk",
+  "versionCode": 45,
+  "versionName": "1.2.15",
+  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.15/guixu-assist-1.2.15.apk",
   "size": 31648753,
-  "sha256": "55cb0d0a433cfe98aeddc7db01d4091abc44266db3822ad979815067574200df",
-  "notes": "1.2.11: 修复地图/照影壁误判导致的循环；占验识别变体+青色描边兜底；点后复用画面提速；选点调试日志。"
+  "sha256": "39d714e58891aadc29a2a5c0c487e3a3a98d369777bfa0adaddda5ca998a03b2",
+  "notes": "1.2.15: 修复编队页技能描述含百分比时完全不点「开始战斗」导致最后 Boss 卡住；开始战斗按钮改为底部中央区域查找，找不到时固定坐标兜底。"
 }
