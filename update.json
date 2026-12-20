@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "1.2.28",
-  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.28/guixu-assist-1.2.28.apk",
-  "size": 31665437,
-  "sha256": "e2cc64951c17a992fc3aeb8805a8a74fbfba65055b4b9d5ee9bc072783357b42",
-  "notes": "1.2.28: 修复选点后按旧画面点空处/重复进入节点的竞态：不再复用点击后的过渡帧，每轮都重新截图；点击后要求连续两帧相近才识别；只在游戏处于前台时操作，避免在其他App/系统页误点；主界面识别加严（避免把胜形佩等页面当成主界面）；保留全流程快速通道与整屏OCR兜底、任务注册表、UI统计与进度条。"
+  "versionCode": 61,
+  "versionName": "1.2.29",
+  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.29/guixu-assist-1.2.29.apk",
+  "size": 31665433,
+  "sha256": "f2294f3cc629dc5084e472685966bff7e3f54cf0340e29056cf24e551a1a15e9",
+  "notes": "1.2.29: 修复平板/异形屏「获得奖励」弹窗被误判为战斗胜利、只点标题或提示文字导致卡住的问题：现在只有「获得奖励」而没有确认/确定按钮时按弹窗处理，优先点提示文字旁的安全空白处，找不到提示时点顶部空白背景；保留全流程快速通道与整屏OCR兜底。"
 }
