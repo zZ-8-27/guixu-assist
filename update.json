@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "1.2.25",
-  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.25/guixu-assist-1.2.25.apk",
-  "size": 31665433,
-  "sha256": "d706a54b55aee2da2b24c17eea1ecaad42140cb84ce4d276033170edd1693435",
-  "notes": "1.2.25: 全流程快速通道（地图光团+青边像素选点/子图线性选点/战斗/胜利/编队/选择著录/选择祝福/驭时器/胜形佩/弹窗/结算）并保留整屏OCR兜底；未知界面不再乱点，暂停等待确认；任务框架 TaskRegistry（先只含鲸骨归墟）；界面新增真实进度条+轮次/节点/步骤/错误统计，移除当前节点显示，暂停提示仅暂停时出现；优化点击与等待延迟。"
+  "versionCode": 60,
+  "versionName": "1.2.28",
+  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.28/guixu-assist-1.2.28.apk",
+  "size": 31665437,
+  "sha256": "e2cc64951c17a992fc3aeb8805a8a74fbfba65055b4b9d5ee9bc072783357b42",
+  "notes": "1.2.28: 修复选点后按旧画面点空处/重复进入节点的竞态：不再复用点击后的过渡帧，每轮都重新截图；点击后要求连续两帧相近才识别；只在游戏处于前台时操作，避免在其他App/系统页误点；主界面识别加严（避免把胜形佩等页面当成主界面）；保留全流程快速通道与整屏OCR兜底、任务注册表、UI统计与进度条。"
 }
