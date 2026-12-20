@@ -1,8 +1,8 @@
-﻿{
-    "versionCode":  52,
-    "versionName":  "1.2.20",
-    "apkUrl":  "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.20/guixu-assist-1.2.20.apk",
-    "size":  31648753,
-    "sha256":  "aecc8c8aa81a5e8af22deb44566db9db91e0005804bba630cea1c39d96d2f08b",
-    "notes":  "1.2.20: 稳定版回退。关闭实验性小区域快速通道，行为与之前稳定的整屏 OCR 状态机一致；保留此前的弹窗叉、地图识别、进行中重进、专精强化弹窗等修复。"
+{
+    "size":  31665433,
+    "notes":  "1.2.24: 稳定性修复：悬浮球默认左侧并记住位置、可拖动收起、日志条加宽；点悬浮球或界面均可开始/继续；停止后可立即重新开始、暂停停止即时生效；前台保活+亮屏锁+省电白名单入口；无障碍三态提示；点击改无障碍手势并加重试；弹窗空白点适配平板；战斗胜利识别确认/确定；驭时器二次确认、胜形佩返回、快速选点跳过已试/当前节点；小区域快速通道仅在竖屏全面屏启用（平板走整屏OCR）。",
+    "versionName":  "1.2.24",
+    "sha256":  "1a5cb1ec610aef36e1ccc8efbbf016e233ccfceaec7a5dc03386931cdda554de",
+    "versionCode":  56,
+    "apkUrl":  "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.24/guixu-assist-1.2.24.apk"
 }
