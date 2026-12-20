@@ -1,8 +1,8 @@
 {
-    "size":  31665433,
-    "notes":  "1.2.24: 稳定性修复：悬浮球默认左侧并记住位置、可拖动收起、日志条加宽；点悬浮球或界面均可开始/继续；停止后可立即重新开始、暂停停止即时生效；前台保活+亮屏锁+省电白名单入口；无障碍三态提示；点击改无障碍手势并加重试；弹窗空白点适配平板；战斗胜利识别确认/确定；驭时器二次确认、胜形佩返回、快速选点跳过已试/当前节点；小区域快速通道仅在竖屏全面屏启用（平板走整屏OCR）。",
-    "versionName":  "1.2.24",
-    "sha256":  "1a5cb1ec610aef36e1ccc8efbbf016e233ccfceaec7a5dc03386931cdda554de",
-    "versionCode":  56,
-    "apkUrl":  "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.24/guixu-assist-1.2.24.apk"
+  "versionCode": 57,
+  "versionName": "1.2.25",
+  "apkUrl": "https://github.com/zZ-8-27/guixu-assist/releases/download/v1.2.25/guixu-assist-1.2.25.apk",
+  "size": 31665433,
+  "sha256": "d706a54b55aee2da2b24c17eea1ecaad42140cb84ce4d276033170edd1693435",
+  "notes": "1.2.25: 全流程快速通道（地图光团+青边像素选点/子图线性选点/战斗/胜利/编队/选择著录/选择祝福/驭时器/胜形佩/弹窗/结算）并保留整屏OCR兜底；未知界面不再乱点，暂停等待确认；任务框架 TaskRegistry（先只含鲸骨归墟）；界面新增真实进度条+轮次/节点/步骤/错误统计，移除当前节点显示，暂停提示仅暂停时出现；优化点击与等待延迟。"
 }
